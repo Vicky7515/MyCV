@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhluri Progress Nkhwashu — Online CV</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #0284c7;
+      --accent-light: #e0f2fe;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header / Hero */
+    header {
+      background: linear-gradient(135deg, var(--primary), #1e293b);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.75rem;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: #ffffff;
+      border: 4px solid rgba(255, 255, 255, 0.25);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .header-info h1 {
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    .header-info .tagline {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      list-style: none;
+      font-size: 0.92rem;
+    }
+
+    .contact-list a {
+      color: #7dd3fc;
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main Grid */
+    main {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      margin-bottom: 1.5rem;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--accent-light);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* About */
+    .about p + p {
+      margin-top: 0.85rem;
+    }
+
+    /* Skills */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+    }
+
+    .skills-list li {
+      background: var(--accent-light);
+      color: #0369a1;
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    /* Timeline items (Experience & Education) */
+    .timeline-item {
+      padding-left: 1rem;
+      border-left: 3px solid var(--accent);
+      margin-bottom: 1.25rem;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-item h3 {
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .timeline-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .timeline-item ul {
+      padding-left: 1.15rem;
+      font-size: 0.95rem;
+    }
+
+    /* Optional Links */
+    .article-list {
+      list-style: none;
+    }
+
+    .article-list li + li {
+      margin-top: 0.6rem;
+    }
+
+    .article-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .article-list a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 1rem 0 2rem;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .contact-list {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header & Contact Details -->
+    <header>
+      <div class="avatar">
+        <!-- Optional: Replace the initials below with <img src="your-photo.jpg" alt="Your Name" /> -->
+        <span>MP</span>
+      </div>
+
+      <div class="header-info">
+        <h1>Muhluri Progress Nkhwashu</h1>
+        <p class="tagline">AI Engineering Bootcamp Student</p>
+        <ul class="contact-list">
+          <li><strong>Phone:</strong>078 188 1470</li>
+          <li><strong>Email:</strong> <a href="mailto:[your.email@example.com]">llishievee.info@gmail.com</a></li>
+          <li><strong>LinkedIn:</strong> <a href="[https://www.linkedin.com/in/your-profile]" target="_blank" rel="noopener">linkedin.com/in/Vee Lee</a></li>
+          <li><strong>GitHub:</strong> <a href="[https://github.com/your-username]" target="_blank" rel="noopener">github.com/Vicky7515</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <!-- Left Column: Skills, Education, Optional Articles -->
+      <aside>
+        <section class="card">
+          <h2>Skills &amp; Competencies</h2>
+          <ul class="skills-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Git &amp; GitHub</li>
+            <li>GitHub Pages</li>
+            <li>Responsive Design</li>
+            <li>Problem Solving</li>
+            <li>Team Collaboration</li>
+            <li>strong computer skill</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Education</h2>
+          <div class="timeline-item">
+            <h3>AI Engineering Bootcamp</h3>
+            <p class="timeline-meta">HyperionDev &bull; [Year – 2026]</p>
+            <p>Currently completing a 12-month AI Engineering course at HyperionDev, developing skills in Python programming, software development, data analysis, machine learning, and artificial intelligence. Gained practical experience in problem-solving, debugging, building applications, working with databases, using Django, and version control with Git and GitHub. Completed hands-on coding projects, including developing a Django-based Sticky Notes application.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>[Previous Qualification / High School]</h3>
+            <p class="timeline-meta"> Jeppe education centre &bull; [2024 – 2025]</p>
+            <p>I completed my matric in 2025</p>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Right Column: About Me (Max 3 Paragraphs) & Work Experience -->
+      <div>
+        <section class="card about">
+          <h2>About Me</h2>
+          <!-- Keep this section to NO MORE THAN 3 paragraphs -->
+          <p>
+            Hello! I am Muhluri, a student at Hyperiondev based in Phalaborwa, South Africa, currently completing my bootcamp studies with HyperionDev. With a background of computer skills from High school, I bring a practical mindset, attention to detail, and a strong work ethic to every project I take on.
+          </p>
+          <p>
+            I am passionate about building clean, accessible, and user-friendly websites that solve real-world problems. What motivates me most in software development is the balance between creative design and logical problem-solving—seeing an idea come to life in the browser is what keeps me curious and eager to keep learning.
+          </p>
+          <p>
+            My goal is to transition into a junior web or software developer role where I can contribute to meaningful projects, collaborate with experienced engineers, and continue growing my technical skills in front-end and full-stack development.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Work Experience</h2>
+          <div class="timeline-item">
+            <h3>[Job Title / Role]</h3>
+            <p class="timeline-meta">[Company / Organisation Name] &bull; [Start Date – End Date]</p>
+            <ul>
+              <li>N/A</li>
+            </ul>
+          </div>
+          <div class="timeline-item">
+            <h3>[Previous Job Title / Volunteer Role]</h3>
+            <p class="timeline-meta">[Company / Organisation Name] &bull; [Start Date – End Date]</p>
+            <ul>
+              <li>N/A</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2027 Muhluri Progress Nkhwashu. Hosted on GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>
